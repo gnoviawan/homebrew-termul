@@ -1,9 +1,9 @@
 cask "termul" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.52"
-  sha256 arm:   "12a6211304bedd06578f9a19d3bc083116e6592a4884e3aa75b905cfb1f3c2a8",
-         intel: "40f3d5caa6903a0275e977a961078a087b5f6425ec843b32ca990730dbba2e69"
+  version "0.4.60"
+  sha256 arm:   "792dab34d28a3713c7aa6c31283ffb1686f95739ff79d7ad985285e17925aa46",
+         intel: "8cef154af698e576d7081904923662494ea99c080d41d7160b4d4aa565762fc5"
 
   url "https://github.com/gnoviawan/termul/releases/download/v#{version}/Termul.Manager_#{version}_#{arch}.dmg"
   name "Termul Manager"
