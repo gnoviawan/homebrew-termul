@@ -1,9 +1,9 @@
 cask "troupe" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "d27494c2ecb3f97fbbbb6d7abc9b480c401d79ba66b034f579985f237c677331",
-         intel: "ff861f88cf1a1e80d2e85562b31c1ff70ff162ec51c304abdebc4bc58843bd02"
+  version "0.8.0"
+  sha256 arm:   "64a0c218dae3e6fe25f5e71887fcf290913fc0a4c11faee9f8ac501ed4a02dc7",
+         intel: "2295f6da9a2d670b7684356a597f609a9faed332d93ec1cd6d518b8cb602ef88"
 
   url "https://github.com/gnoviawan/troupe/releases/download/v#{version}/Troupe_#{version}_#{arch}.dmg"
   name "Troupe"
